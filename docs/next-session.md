@@ -1,0 +1,4 @@
+- players cannot be removed from individual games, but only groups instead 
+- cancel games on specific days 
+- we need a solution for future state - casual sessions exist in groups where multiple games are heald a night, we need to be able to quickly and easily go into it and not only add a score, but add a template game. team design for later 4
+- toggle for group code visibility across other members of the group 

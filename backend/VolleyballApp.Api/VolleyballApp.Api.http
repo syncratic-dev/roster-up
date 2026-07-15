@@ -1,0 +1,6 @@
+@VolleyballApp.Api_HostAddress = http://localhost:5012
+
+GET {{VolleyballApp.Api_HostAddress}}/health
+Accept: application/json
+
+###
